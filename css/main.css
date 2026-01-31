@@ -188,11 +188,13 @@ a:hover {
   justify-content: space-between;
   align-content: center;
   flex-wrap: wrap;
+  gap: 2rem;
 }
 
 .footer-small p {
   font-family: Roboto;
   font-size: 1.6rem;
+  line-height: 2.2rem;
 }
 
 /* Remove phone number when not fitting */
